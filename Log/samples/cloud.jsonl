@@ -1,0 +1,2 @@
+{"eventTime":"2026-11-29T13:14:00Z","sourceIPAddress":"198.51.100.10","userIdentity":{"userName":"alice"},"eventName":"ConsoleLogin"}
+{"eventTime":"2026-11-29T13:15:00Z","sourceIPAddress":"198.51.100.10","userIdentity":{"userName":"alice"},"eventName":"CreateAccessKey"}
